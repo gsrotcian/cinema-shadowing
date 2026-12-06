@@ -18,4 +18,4 @@ git push origin main:gh-pages
 > 참고: GitHub Pages 의 게시 브랜치를 `main` (root) 로 바꾸고 싶다면
 > 저장소 **Settings → Pages → Build and deployment → Source: Deploy from a branch → main / (root) → Save**
 > 에서 바꿀 수 있습니다. 그 뒤로는 `main` 푸시만으로 게시됩니다.
-> (Pickle 연결에는 Pages 설정 변경 권한이 없어 자동으로 바꿀 수 없었습니다.)
+> (저장소 연결 앱에 Pages 설정 변경 권한이 없어 자동으로 바꾸지 못했습니다.)
